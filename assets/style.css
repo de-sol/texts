@@ -35,7 +35,8 @@ a:hover { text-decoration: underline; }
 .work { padding: 1.8rem 0; border-top: 1px solid var(--line); scroll-margin-top: 1rem; }
 .work h2 { font-size: 1.15rem; font-weight: 600; margin: 0 0 .3rem; }
 .work .desc { color: var(--sub); font-size: .9rem; line-height: 1.8; margin: 0 0 .8rem; }
-.chapters { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .1rem 1.6rem; }
+.chapters { list-style: none; margin: 0; padding: 0; }
+.chapters li { margin: .15rem 0; }
 .chapters a { display: inline-block; padding: .15rem 0; }
 
 /* 本文ページ */
